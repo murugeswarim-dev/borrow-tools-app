@@ -1,0 +1,81 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "adm1",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "naji",
+      "password": "naji1",
+      "role": "user"
+    },
+    {
+      "id": "3",
+      "username": "muruges",
+      "password": "muru1",
+      "role": "user"
+    }
+  ],
+  "tools": [
+    {
+      "id": "3",
+      "image": "glue.jpg",
+      "name": "glue",
+      "owner": "muruges",
+      "contact": "1234567890"
+    },
+    {
+      "id": "da17",
+      "image": "ladder.jpg",
+      "name": "Ladder",
+      "owner": "muruges",
+      "contact": "73784697"
+    },
+    {
+      "id": "4602",
+      "image": "tester.jpg",
+      "name": "Voltage Tester",
+      "owner": "admin",
+      "contact": "8608934"
+    },
+    {
+      "id": "4",
+      "image": "hammer.jpg",
+      "name": "Hammer",
+      "owner": "naji",
+      "contact": "1234567890"
+    },
+    {
+      "id": "5",
+      "image": "glue.jpg",
+      "name": "Super Glue",
+      "owner": "muruges",
+      "contact": "1234567890"
+    },
+    {
+      "id": "6",
+      "image": "ladder.jpg",
+      "name": "Ladder",
+      "owner": "muruges",
+      "contact": "73784697"
+    },
+    {
+      "id": "7",
+      "image": "tester.jpg",
+      "name": "Voltage Tester",
+      "owner": "admin",
+      "contact": "8608934"
+    },
+    {
+      "id": "0434",
+      "image": "jkbfk",
+      "name": "glue",
+      "owner": "naji",
+      "contact": "97-979"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,111 @@
+body{
+font-family:Arial;
+background:hsl(227, 66%, 92%);
+margin:0;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+background:#4a6cf7;
+color:white;
+padding:15px;
+}
+
+.navbar a{
+color:white;
+margin-right:15px;
+text-decoration:none;
+}
+
+.navbar a:hover{
+    color: rgb(43, 43, 82);
+    transition: 0.5s;
+}
+
+.container{
+padding:20px;
+text-align:center;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:150px;
+object-fit:cover;
+}
+
+button{
+background:#4a6cf7;
+color:white;
+border:none;
+padding:8px 12px;
+border-radius:5px;
+margin:10px;
+cursor:pointer;
+}
+
+.logout{
+    background: rgb(193, 193, 230);
+    color: black;
+}
+
+.logout:hover{
+    background: rgb(70, 70, 249);
+    transition: 0.3s;
+}
+
+.login-container{
+display:flex;
+flex-direction:column;
+align-items:center;
+margin-top:150px;
+}
+
+.login-container input{
+margin:10px;
+padding:10px;
+width:200px;
+}
+
+.form{
+display:flex;
+flex-direction:column;
+width:250px;
+margin:auto;
+margin-top:50px;
+}
+
+.addinput{
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.searchbtn{
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+}
+
+.loginput{
+    border-radius: 5px;
+}
